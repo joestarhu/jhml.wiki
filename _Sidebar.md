@@ -1,1 +1,2 @@
-# kNN k-Nearest Neighbor
+kNN算法
+# kNN算法介绍
